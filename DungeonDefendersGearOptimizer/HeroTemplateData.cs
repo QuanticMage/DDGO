@@ -28,7 +28,7 @@
 		public string WeaponType = "None";
 		public int Index;		
 
-		public static readonly Dictionary<string, HeroTemplateData> Map = new()
+		public static readonly Dictionary<string, HeroTemplateData> Map = new(StringComparer.OrdinalIgnoreCase)
 		{
 			// ========= APPRENTICE ===========
 			["DunDefPlayers.HeroTemplateApprentice"] = new HeroTemplateData
@@ -411,7 +411,7 @@
 		// DunDefPlanner only models the 11 base classes, so the gender/variant heroes
 		// (Adept, Countess, Ranger, Initiate, Gunwitch) map to their base class — they
 		// share identical tower mechanics.
-		public static readonly Dictionary<string, int> DunDefPlannerClassId = new()
+		public static readonly Dictionary<string, int> DunDefPlannerClassId = new(StringComparer.OrdinalIgnoreCase)
 		{
 			["DunDefPlayers.HeroTemplateApprentice"]            = 2,  // Apprentice
 			["DunDefPlayers.HeroTemplateSquire"]                = 1,  // Squire
